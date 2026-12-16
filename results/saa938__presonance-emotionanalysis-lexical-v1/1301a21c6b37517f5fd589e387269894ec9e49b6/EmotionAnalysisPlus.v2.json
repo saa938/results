@@ -1,0 +1,344 @@
+{
+  "dataset_revision": "685471a409449f8f8c6337dabac334ecb762d4f0",
+  "task_name": "EmotionAnalysisPlus.v2",
+  "mteb_version": "2.28.6",
+  "scores": {
+    "test": [
+      {
+        "scores_per_experiment": [
+          {
+            "accuracy": 0.245455,
+            "lrap": 0.577362,
+            "f1": 0.299513,
+            "hamming": 0.395455
+          },
+          {
+            "accuracy": 0.239572,
+            "lrap": 0.556239,
+            "f1": 0.327679,
+            "hamming": 0.382531
+          },
+          {
+            "accuracy": 0.234225,
+            "lrap": 0.555615,
+            "f1": 0.359268,
+            "hamming": 0.40352
+          },
+          {
+            "accuracy": 0.228342,
+            "lrap": 0.553743,
+            "f1": 0.298907,
+            "hamming": 0.385561
+          },
+          {
+            "accuracy": 0.252941,
+            "lrap": 0.585071,
+            "f1": 0.308218,
+            "hamming": 0.40918
+          },
+          {
+            "accuracy": 0.249198,
+            "lrap": 0.573143,
+            "f1": 0.312211,
+            "hamming": 0.402228
+          },
+          {
+            "accuracy": 0.224064,
+            "lrap": 0.549332,
+            "f1": 0.325484,
+            "hamming": 0.378966
+          },
+          {
+            "accuracy": 0.213369,
+            "lrap": 0.544251,
+            "f1": 0.337585,
+            "hamming": 0.38623
+          },
+          {
+            "accuracy": 0.253476,
+            "lrap": 0.576248,
+            "f1": 0.323078,
+            "hamming": 0.410428
+          },
+          {
+            "accuracy": 0.249733,
+            "lrap": 0.571078,
+            "f1": 0.321577,
+            "hamming": 0.399733
+          }
+        ],
+        "accuracy": 0.239037,
+        "lrap": 0.564208,
+        "f1": 0.321352,
+        "hamming": 0.395383,
+        "main_score": 0.239037,
+        "hf_subset": "pcm",
+        "languages": [
+          "pcm-Latn"
+        ],
+        "mteb_version": "2.28.6"
+      },
+      {
+        "scores_per_experiment": [
+          {
+            "accuracy": 0.425345,
+            "lrap": 0.635299,
+            "f1": 0.262102,
+            "hamming": 0.453262
+          },
+          {
+            "accuracy": 0.441656,
+            "lrap": 0.669385,
+            "f1": 0.274789,
+            "hamming": 0.475429
+          },
+          {
+            "accuracy": 0.446048,
+            "lrap": 0.669803,
+            "f1": 0.262289,
+            "hamming": 0.481075
+          },
+          {
+            "accuracy": 0.478043,
+            "lrap": 0.694061,
+            "f1": 0.276417,
+            "hamming": 0.514952
+          },
+          {
+            "accuracy": 0.46675,
+            "lrap": 0.679005,
+            "f1": 0.276383,
+            "hamming": 0.503032
+          },
+          {
+            "accuracy": 0.415935,
+            "lrap": 0.625993,
+            "f1": 0.261041,
+            "hamming": 0.448766
+          },
+          {
+            "accuracy": 0.467378,
+            "lrap": 0.683187,
+            "f1": 0.27424,
+            "hamming": 0.502719
+          },
+          {
+            "accuracy": 0.443538,
+            "lrap": 0.656629,
+            "f1": 0.265405,
+            "hamming": 0.476683
+          },
+          {
+            "accuracy": 0.444793,
+            "lrap": 0.644814,
+            "f1": 0.272751,
+            "hamming": 0.475847
+          },
+          {
+            "accuracy": 0.432246,
+            "lrap": 0.652551,
+            "f1": 0.269102,
+            "hamming": 0.463509
+          }
+        ],
+        "accuracy": 0.446173,
+        "lrap": 0.661073,
+        "f1": 0.269452,
+        "hamming": 0.479527,
+        "main_score": 0.446173,
+        "hf_subset": "xho",
+        "languages": [
+          "xho-Latn"
+        ],
+        "mteb_version": "2.28.6"
+      }
+    ]
+  },
+  "evaluation_time": 2.8569627000106266,
+  "kg_co2_emissions": null,
+  "date": 1797418971.15929,
+  "evaluation_phases": [
+    {
+      "name": "Encoding training samples",
+      "start": 3.7999998312443495e-06,
+      "end": 0.030158199995639734,
+      "split": "test",
+      "subset": "pcm"
+    },
+    {
+      "name": "Encoding test samples",
+      "start": 0.03335859999060631,
+      "end": 0.24076099999365397,
+      "split": "test",
+      "subset": "pcm"
+    },
+    {
+      "name": "Running experiment (0/10)",
+      "start": 0.24422329998924397,
+      "end": 0.3759882000013022,
+      "split": "test",
+      "subset": "pcm"
+    },
+    {
+      "name": "Running experiment (1/10)",
+      "start": 0.3760022999922512,
+      "end": 0.5096060999931069,
+      "split": "test",
+      "subset": "pcm"
+    },
+    {
+      "name": "Running experiment (2/10)",
+      "start": 0.5096196999948006,
+      "end": 0.63928709999891,
+      "split": "test",
+      "subset": "pcm"
+    },
+    {
+      "name": "Running experiment (3/10)",
+      "start": 0.6392997999937506,
+      "end": 0.7699389999906998,
+      "split": "test",
+      "subset": "pcm"
+    },
+    {
+      "name": "Running experiment (4/10)",
+      "start": 0.7699537000007695,
+      "end": 0.9033455999888247,
+      "split": "test",
+      "subset": "pcm"
+    },
+    {
+      "name": "Running experiment (5/10)",
+      "start": 0.90335999999661,
+      "end": 1.0417626999987988,
+      "split": "test",
+      "subset": "pcm"
+    },
+    {
+      "name": "Running experiment (6/10)",
+      "start": 1.0417766999889864,
+      "end": 1.1731042999890633,
+      "split": "test",
+      "subset": "pcm"
+    },
+    {
+      "name": "Running experiment (7/10)",
+      "start": 1.1731181999930413,
+      "end": 1.3338060999958543,
+      "split": "test",
+      "subset": "pcm"
+    },
+    {
+      "name": "Running experiment (8/10)",
+      "start": 1.333820799991372,
+      "end": 1.473208399998839,
+      "split": "test",
+      "subset": "pcm"
+    },
+    {
+      "name": "Running experiment (9/10)",
+      "start": 1.4732241000019712,
+      "end": 1.6062256000004709,
+      "split": "test",
+      "subset": "pcm"
+    },
+    {
+      "name": "Scoring",
+      "start": 0.24421979999169707,
+      "end": 1.6062304999941261,
+      "split": "test",
+      "subset": "pcm"
+    },
+    {
+      "name": "Encoding training samples",
+      "start": 1.6251561999961268,
+      "end": 1.6397389999910956,
+      "split": "test",
+      "subset": "xho"
+    },
+    {
+      "name": "Encoding test samples",
+      "start": 1.64225949998945,
+      "end": 1.7349671999982093,
+      "split": "test",
+      "subset": "xho"
+    },
+    {
+      "name": "Running experiment (0/10)",
+      "start": 1.7376679000008153,
+      "end": 1.8423064999951748,
+      "split": "test",
+      "subset": "xho"
+    },
+    {
+      "name": "Running experiment (1/10)",
+      "start": 1.8423188999877311,
+      "end": 1.9588827999978093,
+      "split": "test",
+      "subset": "xho"
+    },
+    {
+      "name": "Running experiment (2/10)",
+      "start": 1.9588962999987416,
+      "end": 2.071054100000765,
+      "split": "test",
+      "subset": "xho"
+    },
+    {
+      "name": "Running experiment (3/10)",
+      "start": 2.0710691999993287,
+      "end": 2.1776211999967927,
+      "split": "test",
+      "subset": "xho"
+    },
+    {
+      "name": "Running experiment (4/10)",
+      "start": 2.1776350000000093,
+      "end": 2.288871899989317,
+      "split": "test",
+      "subset": "xho"
+    },
+    {
+      "name": "Running experiment (5/10)",
+      "start": 2.2888862999971025,
+      "end": 2.4214543999987654,
+      "split": "test",
+      "subset": "xho"
+    },
+    {
+      "name": "Running experiment (6/10)",
+      "start": 2.4214686999912374,
+      "end": 2.524000099991099,
+      "split": "test",
+      "subset": "xho"
+    },
+    {
+      "name": "Running experiment (7/10)",
+      "start": 2.5240149999881396,
+      "end": 2.626178999998956,
+      "split": "test",
+      "subset": "xho"
+    },
+    {
+      "name": "Running experiment (8/10)",
+      "start": 2.6261929999891436,
+      "end": 2.7284981999982847,
+      "split": "test",
+      "subset": "xho"
+    },
+    {
+      "name": "Running experiment (9/10)",
+      "start": 2.7285115999984555,
+      "end": 2.838615499989828,
+      "split": "test",
+      "subset": "xho"
+    },
+    {
+      "name": "Scoring",
+      "start": 1.7376643999887165,
+      "end": 2.838620800001081,
+      "split": "test",
+      "subset": "xho"
+    }
+  ]
+}
