@@ -1,0 +1,44 @@
+{
+    "loader_kwargs": {},
+    "name": "saa938/presonance-russian-cedr-v1",
+    "revision": "f756783cef1026f14e76478cc018c3f0cc72bb2f",
+    "release_date": "2026-12-17",
+    "languages": [
+        "rus-Cyrl"
+    ],
+    "n_parameters": 128348933,
+    "n_active_parameters_override": null,
+    "n_embedding_parameters": 42303744,
+    "memory_usage_mb": 490.0,
+    "max_tokens": 512.0,
+    "embed_dim": 5,
+    "license": "apache-2.0",
+    "open_weights": true,
+    "public_training_code": null,
+    "public_training_data": "https://huggingface.co/datasets/mteb/CEDRClassification",
+    "framework": [
+        "Sentence Transformers",
+        "PyTorch"
+    ],
+    "reference": "https://huggingface.co/saa938/presonance-russian-cedr-v1",
+    "similarity_fn_name": "cosine",
+    "use_instructions": true,
+    "training_datasets": [
+        "CEDRClassification"
+    ],
+    "adapted_from": "sergeyzh/BERTA",
+    "superseded_by": null,
+    "modalities": [
+        "text"
+    ],
+    "model_type": [
+        "dense"
+    ],
+    "citation": null,
+    "contacts": null,
+    "experiment_kwargs": null,
+    "output_dtypes": "float32",
+    "extra_requirements_groups": null,
+    "loader": "SentenceTransformerEncoderWrapper",
+    "is_cross_encoder": false
+}

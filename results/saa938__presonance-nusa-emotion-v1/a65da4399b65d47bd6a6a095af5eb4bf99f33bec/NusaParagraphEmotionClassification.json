@@ -1,0 +1,2214 @@
+{
+  "dataset_revision": "5d4381326f7df57557c5a63032efba4a9a9b537a",
+  "task_name": "NusaParagraphEmotionClassification",
+  "mteb_version": "2.28.6",
+  "scores": {
+    "test": [
+      {
+        "scores_per_experiment": [
+          {
+            "accuracy": 0.85,
+            "f1": 0.850669,
+            "f1_weighted": 0.849782,
+            "precision": 0.856009,
+            "precision_weighted": 0.852565,
+            "recall": 0.848344,
+            "recall_weighted": 0.85,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.854,
+            "f1": 0.852282,
+            "f1_weighted": 0.85264,
+            "precision": 0.857626,
+            "precision_weighted": 0.857135,
+            "recall": 0.852731,
+            "recall_weighted": 0.854,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.852,
+            "f1": 0.849198,
+            "f1_weighted": 0.849795,
+            "precision": 0.85809,
+            "precision_weighted": 0.855395,
+            "recall": 0.847686,
+            "recall_weighted": 0.852,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.852,
+            "f1": 0.8507,
+            "f1_weighted": 0.85147,
+            "precision": 0.855894,
+            "precision_weighted": 0.855738,
+            "recall": 0.849983,
+            "recall_weighted": 0.852,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.858,
+            "f1": 0.856415,
+            "f1_weighted": 0.857288,
+            "precision": 0.858878,
+            "precision_weighted": 0.858656,
+            "recall": 0.856046,
+            "recall_weighted": 0.858,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.858,
+            "f1": 0.857052,
+            "f1_weighted": 0.856701,
+            "precision": 0.86574,
+            "precision_weighted": 0.862016,
+            "recall": 0.854935,
+            "recall_weighted": 0.858,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.85,
+            "f1": 0.849443,
+            "f1_weighted": 0.849653,
+            "precision": 0.853085,
+            "precision_weighted": 0.851352,
+            "recall": 0.847856,
+            "recall_weighted": 0.85,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.856,
+            "f1": 0.854339,
+            "f1_weighted": 0.854869,
+            "precision": 0.859122,
+            "precision_weighted": 0.857192,
+            "recall": 0.852903,
+            "recall_weighted": 0.856,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.842,
+            "f1": 0.83987,
+            "f1_weighted": 0.839751,
+            "precision": 0.849135,
+            "precision_weighted": 0.845904,
+            "recall": 0.838471,
+            "recall_weighted": 0.842,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.854,
+            "f1": 0.852234,
+            "f1_weighted": 0.853436,
+            "precision": 0.855313,
+            "precision_weighted": 0.856427,
+            "recall": 0.852647,
+            "recall_weighted": 0.854,
+            "ap": null,
+            "ap_weighted": null
+          }
+        ],
+        "accuracy": 0.8526,
+        "f1": 0.85122,
+        "f1_weighted": 0.851539,
+        "precision": 0.856889,
+        "precision_weighted": 0.855238,
+        "recall": 0.85016,
+        "recall_weighted": 0.8526,
+        "ap": NaN,
+        "ap_weighted": NaN,
+        "main_score": 0.85122,
+        "hf_subset": "btk",
+        "languages": [
+          "bbc-Latn"
+        ],
+        "mteb_version": "2.28.6"
+      },
+      {
+        "scores_per_experiment": [
+          {
+            "accuracy": 0.88,
+            "f1": 0.874038,
+            "f1_weighted": 0.879937,
+            "precision": 0.876795,
+            "precision_weighted": 0.880395,
+            "recall": 0.871824,
+            "recall_weighted": 0.88,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.8825,
+            "f1": 0.876551,
+            "f1_weighted": 0.882361,
+            "precision": 0.88259,
+            "precision_weighted": 0.884851,
+            "recall": 0.873517,
+            "recall_weighted": 0.8825,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.8725,
+            "f1": 0.866235,
+            "f1_weighted": 0.872012,
+            "precision": 0.874389,
+            "precision_weighted": 0.873944,
+            "recall": 0.860668,
+            "recall_weighted": 0.8725,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.86875,
+            "f1": 0.861279,
+            "f1_weighted": 0.868822,
+            "precision": 0.876591,
+            "precision_weighted": 0.875219,
+            "recall": 0.85341,
+            "recall_weighted": 0.86875,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.86875,
+            "f1": 0.862008,
+            "f1_weighted": 0.86839,
+            "precision": 0.875396,
+            "precision_weighted": 0.871979,
+            "recall": 0.852693,
+            "recall_weighted": 0.86875,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.87,
+            "f1": 0.86314,
+            "f1_weighted": 0.869624,
+            "precision": 0.871349,
+            "precision_weighted": 0.871096,
+            "recall": 0.856781,
+            "recall_weighted": 0.87,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.865,
+            "f1": 0.857353,
+            "f1_weighted": 0.865172,
+            "precision": 0.876265,
+            "precision_weighted": 0.874496,
+            "recall": 0.848926,
+            "recall_weighted": 0.865,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.87625,
+            "f1": 0.871393,
+            "f1_weighted": 0.876085,
+            "precision": 0.882336,
+            "precision_weighted": 0.878453,
+            "recall": 0.863001,
+            "recall_weighted": 0.87625,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.86875,
+            "f1": 0.862343,
+            "f1_weighted": 0.868663,
+            "precision": 0.878653,
+            "precision_weighted": 0.873836,
+            "recall": 0.85167,
+            "recall_weighted": 0.86875,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.88125,
+            "f1": 0.874726,
+            "f1_weighted": 0.880972,
+            "precision": 0.878132,
+            "precision_weighted": 0.881836,
+            "recall": 0.872582,
+            "recall_weighted": 0.88125,
+            "ap": null,
+            "ap_weighted": null
+          }
+        ],
+        "accuracy": 0.873375,
+        "f1": 0.866907,
+        "f1_weighted": 0.873204,
+        "precision": 0.87725,
+        "precision_weighted": 0.87661,
+        "recall": 0.860507,
+        "recall_weighted": 0.873375,
+        "ap": NaN,
+        "ap_weighted": NaN,
+        "main_score": 0.866907,
+        "hf_subset": "bew",
+        "languages": [
+          "bew-Latn"
+        ],
+        "mteb_version": "2.28.6"
+      },
+      {
+        "scores_per_experiment": [
+          {
+            "accuracy": 0.776667,
+            "f1": 0.722757,
+            "f1_weighted": 0.763029,
+            "precision": 0.811009,
+            "precision_weighted": 0.796485,
+            "recall": 0.702533,
+            "recall_weighted": 0.776667,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.763333,
+            "f1": 0.70176,
+            "f1_weighted": 0.74625,
+            "precision": 0.812537,
+            "precision_weighted": 0.792073,
+            "recall": 0.683176,
+            "recall_weighted": 0.763333,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.77,
+            "f1": 0.711659,
+            "f1_weighted": 0.754881,
+            "precision": 0.812052,
+            "precision_weighted": 0.794204,
+            "recall": 0.688352,
+            "recall_weighted": 0.77,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.786667,
+            "f1": 0.730638,
+            "f1_weighted": 0.774576,
+            "precision": 0.81477,
+            "precision_weighted": 0.805548,
+            "recall": 0.709864,
+            "recall_weighted": 0.786667,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.776667,
+            "f1": 0.722162,
+            "f1_weighted": 0.764172,
+            "precision": 0.80974,
+            "precision_weighted": 0.797473,
+            "recall": 0.700603,
+            "recall_weighted": 0.776667,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.78,
+            "f1": 0.725574,
+            "f1_weighted": 0.766881,
+            "precision": 0.812906,
+            "precision_weighted": 0.800095,
+            "recall": 0.705836,
+            "recall_weighted": 0.78,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.77,
+            "f1": 0.711945,
+            "f1_weighted": 0.755617,
+            "precision": 0.810174,
+            "precision_weighted": 0.794264,
+            "recall": 0.689784,
+            "recall_weighted": 0.77,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.76,
+            "f1": 0.698307,
+            "f1_weighted": 0.744769,
+            "precision": 0.805052,
+            "precision_weighted": 0.789023,
+            "recall": 0.680089,
+            "recall_weighted": 0.76,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.773333,
+            "f1": 0.714812,
+            "f1_weighted": 0.759516,
+            "precision": 0.808688,
+            "precision_weighted": 0.795878,
+            "recall": 0.694391,
+            "recall_weighted": 0.773333,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.776667,
+            "f1": 0.721623,
+            "f1_weighted": 0.762528,
+            "precision": 0.813198,
+            "precision_weighted": 0.798221,
+            "recall": 0.700515,
+            "recall_weighted": 0.776667,
+            "ap": null,
+            "ap_weighted": null
+          }
+        ],
+        "accuracy": 0.773333,
+        "f1": 0.716124,
+        "f1_weighted": 0.759222,
+        "precision": 0.811013,
+        "precision_weighted": 0.796326,
+        "recall": 0.695514,
+        "recall_weighted": 0.773333,
+        "ap": NaN,
+        "ap_weighted": NaN,
+        "main_score": 0.716124,
+        "hf_subset": "bug",
+        "languages": [
+          "bug-Latn"
+        ],
+        "mteb_version": "2.28.6"
+      },
+      {
+        "scores_per_experiment": [
+          {
+            "accuracy": 0.905,
+            "f1": 0.899581,
+            "f1_weighted": 0.905093,
+            "precision": 0.90397,
+            "precision_weighted": 0.906809,
+            "recall": 0.897074,
+            "recall_weighted": 0.905,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.90625,
+            "f1": 0.901325,
+            "f1_weighted": 0.90655,
+            "precision": 0.902256,
+            "precision_weighted": 0.907914,
+            "recall": 0.90164,
+            "recall_weighted": 0.90625,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.905,
+            "f1": 0.901001,
+            "f1_weighted": 0.90531,
+            "precision": 0.901959,
+            "precision_weighted": 0.906765,
+            "recall": 0.901343,
+            "recall_weighted": 0.905,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.89625,
+            "f1": 0.89071,
+            "f1_weighted": 0.896658,
+            "precision": 0.893227,
+            "precision_weighted": 0.898087,
+            "recall": 0.889365,
+            "recall_weighted": 0.89625,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.905,
+            "f1": 0.899195,
+            "f1_weighted": 0.904335,
+            "precision": 0.90605,
+            "precision_weighted": 0.905752,
+            "recall": 0.894844,
+            "recall_weighted": 0.905,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.90625,
+            "f1": 0.901129,
+            "f1_weighted": 0.906515,
+            "precision": 0.902531,
+            "precision_weighted": 0.907939,
+            "recall": 0.901087,
+            "recall_weighted": 0.90625,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.89625,
+            "f1": 0.8916,
+            "f1_weighted": 0.896604,
+            "precision": 0.894912,
+            "precision_weighted": 0.898182,
+            "recall": 0.889762,
+            "recall_weighted": 0.89625,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.9025,
+            "f1": 0.897422,
+            "f1_weighted": 0.90288,
+            "precision": 0.898812,
+            "precision_weighted": 0.904811,
+            "recall": 0.897805,
+            "recall_weighted": 0.9025,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.9025,
+            "f1": 0.897587,
+            "f1_weighted": 0.902816,
+            "precision": 0.89739,
+            "precision_weighted": 0.903635,
+            "recall": 0.898337,
+            "recall_weighted": 0.9025,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.90125,
+            "f1": 0.896889,
+            "f1_weighted": 0.901159,
+            "precision": 0.898697,
+            "precision_weighted": 0.902782,
+            "recall": 0.897019,
+            "recall_weighted": 0.90125,
+            "ap": null,
+            "ap_weighted": null
+          }
+        ],
+        "accuracy": 0.902625,
+        "f1": 0.897644,
+        "f1_weighted": 0.902792,
+        "precision": 0.89998,
+        "precision_weighted": 0.904267,
+        "recall": 0.896828,
+        "recall_weighted": 0.902625,
+        "ap": NaN,
+        "ap_weighted": NaN,
+        "main_score": 0.897644,
+        "hf_subset": "jav",
+        "languages": [
+          "jav-Latn"
+        ],
+        "mteb_version": "2.28.6"
+      },
+      {
+        "scores_per_experiment": [
+          {
+            "accuracy": 0.876,
+            "f1": 0.839996,
+            "f1_weighted": 0.875137,
+            "precision": 0.841889,
+            "precision_weighted": 0.877559,
+            "recall": 0.842364,
+            "recall_weighted": 0.876,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.87,
+            "f1": 0.839888,
+            "f1_weighted": 0.870323,
+            "precision": 0.838966,
+            "precision_weighted": 0.872605,
+            "recall": 0.842327,
+            "recall_weighted": 0.87,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.876,
+            "f1": 0.843666,
+            "f1_weighted": 0.875715,
+            "precision": 0.849654,
+            "precision_weighted": 0.877748,
+            "recall": 0.840059,
+            "recall_weighted": 0.876,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.874,
+            "f1": 0.840041,
+            "f1_weighted": 0.873297,
+            "precision": 0.842917,
+            "precision_weighted": 0.875812,
+            "recall": 0.840832,
+            "recall_weighted": 0.874,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.88,
+            "f1": 0.844932,
+            "f1_weighted": 0.879586,
+            "precision": 0.849595,
+            "precision_weighted": 0.881475,
+            "recall": 0.843243,
+            "recall_weighted": 0.88,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.874,
+            "f1": 0.837083,
+            "f1_weighted": 0.873184,
+            "precision": 0.843572,
+            "precision_weighted": 0.876362,
+            "recall": 0.835526,
+            "recall_weighted": 0.874,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.878,
+            "f1": 0.842079,
+            "f1_weighted": 0.87779,
+            "precision": 0.841864,
+            "precision_weighted": 0.87855,
+            "recall": 0.843207,
+            "recall_weighted": 0.878,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.88,
+            "f1": 0.847292,
+            "f1_weighted": 0.880106,
+            "precision": 0.849198,
+            "precision_weighted": 0.881368,
+            "recall": 0.846591,
+            "recall_weighted": 0.88,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.87,
+            "f1": 0.844107,
+            "f1_weighted": 0.870446,
+            "precision": 0.847317,
+            "precision_weighted": 0.874196,
+            "recall": 0.843432,
+            "recall_weighted": 0.87,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.878,
+            "f1": 0.844706,
+            "f1_weighted": 0.878069,
+            "precision": 0.844615,
+            "precision_weighted": 0.878837,
+            "recall": 0.845246,
+            "recall_weighted": 0.878,
+            "ap": null,
+            "ap_weighted": null
+          }
+        ],
+        "accuracy": 0.8756,
+        "f1": 0.842379,
+        "f1_weighted": 0.875365,
+        "precision": 0.844959,
+        "precision_weighted": 0.877451,
+        "recall": 0.842283,
+        "recall_weighted": 0.8756,
+        "ap": NaN,
+        "ap_weighted": NaN,
+        "main_score": 0.842379,
+        "hf_subset": "mad",
+        "languages": [
+          "mad-Latn"
+        ],
+        "mteb_version": "2.28.6"
+      },
+      {
+        "scores_per_experiment": [
+          {
+            "accuracy": 0.824,
+            "f1": 0.826169,
+            "f1_weighted": 0.822388,
+            "precision": 0.849298,
+            "precision_weighted": 0.829819,
+            "recall": 0.812533,
+            "recall_weighted": 0.824,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.818,
+            "f1": 0.815479,
+            "f1_weighted": 0.817136,
+            "precision": 0.828786,
+            "precision_weighted": 0.820266,
+            "recall": 0.80635,
+            "recall_weighted": 0.818,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.82,
+            "f1": 0.820482,
+            "f1_weighted": 0.819425,
+            "precision": 0.833527,
+            "precision_weighted": 0.823662,
+            "recall": 0.812281,
+            "recall_weighted": 0.82,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.816,
+            "f1": 0.814136,
+            "f1_weighted": 0.814774,
+            "precision": 0.823909,
+            "precision_weighted": 0.817961,
+            "recall": 0.80807,
+            "recall_weighted": 0.816,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.818,
+            "f1": 0.814376,
+            "f1_weighted": 0.816242,
+            "precision": 0.832602,
+            "precision_weighted": 0.819967,
+            "recall": 0.802578,
+            "recall_weighted": 0.818,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.822,
+            "f1": 0.823008,
+            "f1_weighted": 0.820974,
+            "precision": 0.827852,
+            "precision_weighted": 0.824062,
+            "recall": 0.821675,
+            "recall_weighted": 0.822,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.822,
+            "f1": 0.818041,
+            "f1_weighted": 0.820674,
+            "precision": 0.827865,
+            "precision_weighted": 0.822617,
+            "recall": 0.811667,
+            "recall_weighted": 0.822,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.816,
+            "f1": 0.815507,
+            "f1_weighted": 0.814814,
+            "precision": 0.83472,
+            "precision_weighted": 0.819034,
+            "recall": 0.802019,
+            "recall_weighted": 0.816,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.822,
+            "f1": 0.821048,
+            "f1_weighted": 0.820325,
+            "precision": 0.829472,
+            "precision_weighted": 0.824818,
+            "recall": 0.817944,
+            "recall_weighted": 0.822,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.814,
+            "f1": 0.817315,
+            "f1_weighted": 0.813037,
+            "precision": 0.842558,
+            "precision_weighted": 0.822732,
+            "recall": 0.802643,
+            "recall_weighted": 0.814,
+            "ap": null,
+            "ap_weighted": null
+          }
+        ],
+        "accuracy": 0.8192,
+        "f1": 0.818556,
+        "f1_weighted": 0.817979,
+        "precision": 0.833059,
+        "precision_weighted": 0.822494,
+        "recall": 0.809776,
+        "recall_weighted": 0.8192,
+        "ap": NaN,
+        "ap_weighted": NaN,
+        "main_score": 0.818556,
+        "hf_subset": "mak",
+        "languages": [
+          "mak-Latn"
+        ],
+        "mteb_version": "2.28.6"
+      },
+      {
+        "scores_per_experiment": [
+          {
+            "accuracy": 0.935,
+            "f1": 0.929421,
+            "f1_weighted": 0.93464,
+            "precision": 0.933162,
+            "precision_weighted": 0.935578,
+            "recall": 0.927251,
+            "recall_weighted": 0.935,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.9325,
+            "f1": 0.92397,
+            "f1_weighted": 0.932215,
+            "precision": 0.926299,
+            "precision_weighted": 0.933107,
+            "recall": 0.923158,
+            "recall_weighted": 0.9325,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.93125,
+            "f1": 0.921335,
+            "f1_weighted": 0.93113,
+            "precision": 0.922278,
+            "precision_weighted": 0.933129,
+            "recall": 0.923276,
+            "recall_weighted": 0.93125,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.935,
+            "f1": 0.925991,
+            "f1_weighted": 0.934867,
+            "precision": 0.926828,
+            "precision_weighted": 0.936468,
+            "recall": 0.927288,
+            "recall_weighted": 0.935,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.9375,
+            "f1": 0.929068,
+            "f1_weighted": 0.937398,
+            "precision": 0.929129,
+            "precision_weighted": 0.938505,
+            "recall": 0.930498,
+            "recall_weighted": 0.9375,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.93875,
+            "f1": 0.930423,
+            "f1_weighted": 0.938637,
+            "precision": 0.9307,
+            "precision_weighted": 0.940033,
+            "recall": 0.931941,
+            "recall_weighted": 0.93875,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.935,
+            "f1": 0.928061,
+            "f1_weighted": 0.934803,
+            "precision": 0.929979,
+            "precision_weighted": 0.936001,
+            "recall": 0.92785,
+            "recall_weighted": 0.935,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.9375,
+            "f1": 0.928981,
+            "f1_weighted": 0.937346,
+            "precision": 0.929606,
+            "precision_weighted": 0.938806,
+            "recall": 0.93028,
+            "recall_weighted": 0.9375,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.93375,
+            "f1": 0.925253,
+            "f1_weighted": 0.933445,
+            "precision": 0.927,
+            "precision_weighted": 0.93415,
+            "recall": 0.924819,
+            "recall_weighted": 0.93375,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.9325,
+            "f1": 0.924196,
+            "f1_weighted": 0.932364,
+            "precision": 0.925414,
+            "precision_weighted": 0.933298,
+            "recall": 0.924365,
+            "recall_weighted": 0.9325,
+            "ap": null,
+            "ap_weighted": null
+          }
+        ],
+        "accuracy": 0.934875,
+        "f1": 0.92667,
+        "f1_weighted": 0.934685,
+        "precision": 0.928039,
+        "precision_weighted": 0.935907,
+        "recall": 0.927072,
+        "recall_weighted": 0.934875,
+        "ap": NaN,
+        "ap_weighted": NaN,
+        "main_score": 0.92667,
+        "hf_subset": "min",
+        "languages": [
+          "min-Latn"
+        ],
+        "mteb_version": "2.28.6"
+      },
+      {
+        "scores_per_experiment": [
+          {
+            "accuracy": 0.9275,
+            "f1": 0.917134,
+            "f1_weighted": 0.926465,
+            "precision": 0.943769,
+            "precision_weighted": 0.930619,
+            "recall": 0.902007,
+            "recall_weighted": 0.9275,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.92,
+            "f1": 0.898586,
+            "f1_weighted": 0.917942,
+            "precision": 0.93574,
+            "precision_weighted": 0.924692,
+            "recall": 0.882429,
+            "recall_weighted": 0.92,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.9175,
+            "f1": 0.901831,
+            "f1_weighted": 0.91639,
+            "precision": 0.935969,
+            "precision_weighted": 0.924183,
+            "recall": 0.885439,
+            "recall_weighted": 0.9175,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.92,
+            "f1": 0.909958,
+            "f1_weighted": 0.919314,
+            "precision": 0.938428,
+            "precision_weighted": 0.925454,
+            "recall": 0.894618,
+            "recall_weighted": 0.92,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.925,
+            "f1": 0.904456,
+            "f1_weighted": 0.922834,
+            "precision": 0.942224,
+            "precision_weighted": 0.929322,
+            "recall": 0.887355,
+            "recall_weighted": 0.925,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.9125,
+            "f1": 0.89847,
+            "f1_weighted": 0.91179,
+            "precision": 0.934169,
+            "precision_weighted": 0.921238,
+            "recall": 0.881876,
+            "recall_weighted": 0.9125,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.9225,
+            "f1": 0.906973,
+            "f1_weighted": 0.920816,
+            "precision": 0.939138,
+            "precision_weighted": 0.925891,
+            "recall": 0.890365,
+            "recall_weighted": 0.9225,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.935,
+            "f1": 0.926963,
+            "f1_weighted": 0.934435,
+            "precision": 0.947256,
+            "precision_weighted": 0.9375,
+            "recall": 0.914627,
+            "recall_weighted": 0.935,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.915,
+            "f1": 0.900983,
+            "f1_weighted": 0.913717,
+            "precision": 0.934738,
+            "precision_weighted": 0.920505,
+            "recall": 0.884218,
+            "recall_weighted": 0.915,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.9225,
+            "f1": 0.900943,
+            "f1_weighted": 0.92028,
+            "precision": 0.936778,
+            "precision_weighted": 0.925614,
+            "recall": 0.884849,
+            "recall_weighted": 0.9225,
+            "ap": null,
+            "ap_weighted": null
+          }
+        ],
+        "accuracy": 0.92175,
+        "f1": 0.90663,
+        "f1_weighted": 0.920398,
+        "precision": 0.938821,
+        "precision_weighted": 0.926502,
+        "recall": 0.890778,
+        "recall_weighted": 0.92175,
+        "ap": NaN,
+        "ap_weighted": NaN,
+        "main_score": 0.90663,
+        "hf_subset": "mui",
+        "languages": [
+          "mui-Latn"
+        ],
+        "mteb_version": "2.28.6"
+      },
+      {
+        "scores_per_experiment": [
+          {
+            "accuracy": 0.866667,
+            "f1": 0.84673,
+            "f1_weighted": 0.861437,
+            "precision": 0.870933,
+            "precision_weighted": 0.868005,
+            "recall": 0.83742,
+            "recall_weighted": 0.866667,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.876667,
+            "f1": 0.859422,
+            "f1_weighted": 0.871834,
+            "precision": 0.878485,
+            "precision_weighted": 0.876666,
+            "recall": 0.853121,
+            "recall_weighted": 0.876667,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.863333,
+            "f1": 0.842941,
+            "f1_weighted": 0.858702,
+            "precision": 0.869849,
+            "precision_weighted": 0.867465,
+            "recall": 0.832043,
+            "recall_weighted": 0.863333,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.876667,
+            "f1": 0.860487,
+            "f1_weighted": 0.872324,
+            "precision": 0.881234,
+            "precision_weighted": 0.877316,
+            "recall": 0.851461,
+            "recall_weighted": 0.876667,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.876667,
+            "f1": 0.861316,
+            "f1_weighted": 0.872252,
+            "precision": 0.881179,
+            "precision_weighted": 0.877016,
+            "recall": 0.853121,
+            "recall_weighted": 0.876667,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.87,
+            "f1": 0.851742,
+            "f1_weighted": 0.86532,
+            "precision": 0.869724,
+            "precision_weighted": 0.869574,
+            "recall": 0.845245,
+            "recall_weighted": 0.87,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.88,
+            "f1": 0.858781,
+            "f1_weighted": 0.874662,
+            "precision": 0.875253,
+            "precision_weighted": 0.879265,
+            "recall": 0.855542,
+            "recall_weighted": 0.88,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.873333,
+            "f1": 0.852883,
+            "f1_weighted": 0.867568,
+            "precision": 0.875104,
+            "precision_weighted": 0.873227,
+            "recall": 0.845349,
+            "recall_weighted": 0.873333,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.863333,
+            "f1": 0.843967,
+            "f1_weighted": 0.859061,
+            "precision": 0.867451,
+            "precision_weighted": 0.86719,
+            "recall": 0.835863,
+            "recall_weighted": 0.863333,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.88,
+            "f1": 0.859581,
+            "f1_weighted": 0.87592,
+            "precision": 0.87541,
+            "precision_weighted": 0.879105,
+            "recall": 0.853247,
+            "recall_weighted": 0.88,
+            "ap": null,
+            "ap_weighted": null
+          }
+        ],
+        "accuracy": 0.872667,
+        "f1": 0.853785,
+        "f1_weighted": 0.867908,
+        "precision": 0.874462,
+        "precision_weighted": 0.873483,
+        "recall": 0.846241,
+        "recall_weighted": 0.872667,
+        "ap": NaN,
+        "ap_weighted": NaN,
+        "main_score": 0.853785,
+        "hf_subset": "rej",
+        "languages": [
+          "rej-Latn"
+        ],
+        "mteb_version": "2.28.6"
+      },
+      {
+        "scores_per_experiment": [
+          {
+            "accuracy": 0.87625,
+            "f1": 0.869083,
+            "f1_weighted": 0.874918,
+            "precision": 0.873174,
+            "precision_weighted": 0.875371,
+            "recall": 0.866925,
+            "recall_weighted": 0.87625,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.875,
+            "f1": 0.868267,
+            "f1_weighted": 0.873783,
+            "precision": 0.871995,
+            "precision_weighted": 0.873875,
+            "recall": 0.86589,
+            "recall_weighted": 0.875,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.8775,
+            "f1": 0.87113,
+            "f1_weighted": 0.8767,
+            "precision": 0.872694,
+            "precision_weighted": 0.876714,
+            "recall": 0.870504,
+            "recall_weighted": 0.8775,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.8725,
+            "f1": 0.86476,
+            "f1_weighted": 0.871067,
+            "precision": 0.868584,
+            "precision_weighted": 0.871334,
+            "recall": 0.862785,
+            "recall_weighted": 0.8725,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.86875,
+            "f1": 0.85977,
+            "f1_weighted": 0.866332,
+            "precision": 0.865478,
+            "precision_weighted": 0.867823,
+            "recall": 0.858309,
+            "recall_weighted": 0.86875,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.87875,
+            "f1": 0.873632,
+            "f1_weighted": 0.878079,
+            "precision": 0.875864,
+            "precision_weighted": 0.878457,
+            "recall": 0.872596,
+            "recall_weighted": 0.87875,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.86375,
+            "f1": 0.855684,
+            "f1_weighted": 0.862265,
+            "precision": 0.857908,
+            "precision_weighted": 0.862623,
+            "recall": 0.855562,
+            "recall_weighted": 0.86375,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.8675,
+            "f1": 0.860207,
+            "f1_weighted": 0.866588,
+            "precision": 0.8641,
+            "precision_weighted": 0.867656,
+            "recall": 0.858551,
+            "recall_weighted": 0.8675,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.87,
+            "f1": 0.862808,
+            "f1_weighted": 0.86924,
+            "precision": 0.864256,
+            "precision_weighted": 0.868992,
+            "recall": 0.861944,
+            "recall_weighted": 0.87,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.87,
+            "f1": 0.86258,
+            "f1_weighted": 0.868673,
+            "precision": 0.866816,
+            "precision_weighted": 0.868854,
+            "recall": 0.859931,
+            "recall_weighted": 0.87,
+            "ap": null,
+            "ap_weighted": null
+          }
+        ],
+        "accuracy": 0.872,
+        "f1": 0.864792,
+        "f1_weighted": 0.870764,
+        "precision": 0.868087,
+        "precision_weighted": 0.87117,
+        "recall": 0.8633,
+        "recall_weighted": 0.872,
+        "ap": NaN,
+        "ap_weighted": NaN,
+        "main_score": 0.864792,
+        "hf_subset": "sun",
+        "languages": [
+          "sun-Latn"
+        ],
+        "mteb_version": "2.28.6"
+      }
+    ]
+  },
+  "evaluation_time": 59.76406970000244,
+  "kg_co2_emissions": null,
+  "date": 1797542349.039896,
+  "evaluation_phases": [
+    {
+      "name": "Encoding training samples",
+      "start": 3.640000068116933e-05,
+      "end": 2.5023779000039212,
+      "split": "test",
+      "subset": "btk"
+    },
+    {
+      "name": "Encoding test samples",
+      "start": 2.5101543000055244,
+      "end": 5.188820299998042,
+      "split": "test",
+      "subset": "btk"
+    },
+    {
+      "name": "Running experiment (0/10)",
+      "start": 5.188910400000168,
+      "end": 5.2698142000008374,
+      "split": "test",
+      "subset": "btk"
+    },
+    {
+      "name": "Running experiment (1/10)",
+      "start": 5.269904300002963,
+      "end": 5.287931700004265,
+      "split": "test",
+      "subset": "btk"
+    },
+    {
+      "name": "Running experiment (2/10)",
+      "start": 5.288075700009358,
+      "end": 5.305106500003603,
+      "split": "test",
+      "subset": "btk"
+    },
+    {
+      "name": "Running experiment (3/10)",
+      "start": 5.305164600009448,
+      "end": 5.3196375999978045,
+      "split": "test",
+      "subset": "btk"
+    },
+    {
+      "name": "Running experiment (4/10)",
+      "start": 5.319700300009572,
+      "end": 5.336857500005863,
+      "split": "test",
+      "subset": "btk"
+    },
+    {
+      "name": "Running experiment (5/10)",
+      "start": 5.336907999997493,
+      "end": 5.351286600009189,
+      "split": "test",
+      "subset": "btk"
+    },
+    {
+      "name": "Running experiment (6/10)",
+      "start": 5.351374300007592,
+      "end": 5.367172600002959,
+      "split": "test",
+      "subset": "btk"
+    },
+    {
+      "name": "Running experiment (7/10)",
+      "start": 5.367243400003645,
+      "end": 5.381159099997603,
+      "split": "test",
+      "subset": "btk"
+    },
+    {
+      "name": "Running experiment (8/10)",
+      "start": 5.381297900006757,
+      "end": 5.398273900005734,
+      "split": "test",
+      "subset": "btk"
+    },
+    {
+      "name": "Running experiment (9/10)",
+      "start": 5.3983605000103125,
+      "end": 5.414766900008544,
+      "split": "test",
+      "subset": "btk"
+    },
+    {
+      "name": "Scoring",
+      "start": 5.1888497000036296,
+      "end": 5.414774800010491,
+      "split": "test",
+      "subset": "btk"
+    },
+    {
+      "name": "Encoding training samples",
+      "start": 5.450615399997332,
+      "end": 9.086647200005245,
+      "split": "test",
+      "subset": "bew"
+    },
+    {
+      "name": "Encoding test samples",
+      "start": 9.096982500006561,
+      "end": 14.613164599999436,
+      "split": "test",
+      "subset": "bew"
+    },
+    {
+      "name": "Running experiment (0/10)",
+      "start": 14.613263899998856,
+      "end": 14.636811100004707,
+      "split": "test",
+      "subset": "bew"
+    },
+    {
+      "name": "Running experiment (1/10)",
+      "start": 14.636985899996944,
+      "end": 14.661239499997464,
+      "split": "test",
+      "subset": "bew"
+    },
+    {
+      "name": "Running experiment (2/10)",
+      "start": 14.66132130000915,
+      "end": 14.688322300004074,
+      "split": "test",
+      "subset": "bew"
+    },
+    {
+      "name": "Running experiment (3/10)",
+      "start": 14.688470499997493,
+      "end": 14.729875500008347,
+      "split": "test",
+      "subset": "bew"
+    },
+    {
+      "name": "Running experiment (4/10)",
+      "start": 14.73023600000306,
+      "end": 14.79497600000468,
+      "split": "test",
+      "subset": "bew"
+    },
+    {
+      "name": "Running experiment (5/10)",
+      "start": 14.795055199996568,
+      "end": 14.814598199998727,
+      "split": "test",
+      "subset": "bew"
+    },
+    {
+      "name": "Running experiment (6/10)",
+      "start": 14.81467690000136,
+      "end": 14.834794399997918,
+      "split": "test",
+      "subset": "bew"
+    },
+    {
+      "name": "Running experiment (7/10)",
+      "start": 14.834862100004102,
+      "end": 14.853253799999948,
+      "split": "test",
+      "subset": "bew"
+    },
+    {
+      "name": "Running experiment (8/10)",
+      "start": 14.853331400008756,
+      "end": 14.871947000006912,
+      "split": "test",
+      "subset": "bew"
+    },
+    {
+      "name": "Running experiment (9/10)",
+      "start": 14.8720261999988,
+      "end": 14.890937300006044,
+      "split": "test",
+      "subset": "bew"
+    },
+    {
+      "name": "Scoring",
+      "start": 14.613193400000455,
+      "end": 14.890942099998938,
+      "split": "test",
+      "subset": "bew"
+    },
+    {
+      "name": "Encoding training samples",
+      "start": 14.927484900006675,
+      "end": 15.438629500000388,
+      "split": "test",
+      "subset": "bug"
+    },
+    {
+      "name": "Encoding test samples",
+      "start": 15.44284570000309,
+      "end": 17.484270200002356,
+      "split": "test",
+      "subset": "bug"
+    },
+    {
+      "name": "Running experiment (0/10)",
+      "start": 17.48433059999661,
+      "end": 17.501772700008587,
+      "split": "test",
+      "subset": "bug"
+    },
+    {
+      "name": "Running experiment (1/10)",
+      "start": 17.501815700001316,
+      "end": 17.51957869999751,
+      "split": "test",
+      "subset": "bug"
+    },
+    {
+      "name": "Running experiment (2/10)",
+      "start": 17.51971570000751,
+      "end": 17.537862199998926,
+      "split": "test",
+      "subset": "bug"
+    },
+    {
+      "name": "Running experiment (3/10)",
+      "start": 17.5379069000046,
+      "end": 17.555886900008772,
+      "split": "test",
+      "subset": "bug"
+    },
+    {
+      "name": "Running experiment (4/10)",
+      "start": 17.555925000007846,
+      "end": 17.57239169999957,
+      "split": "test",
+      "subset": "bug"
+    },
+    {
+      "name": "Running experiment (5/10)",
+      "start": 17.572436500006006,
+      "end": 17.589733700006036,
+      "split": "test",
+      "subset": "bug"
+    },
+    {
+      "name": "Running experiment (6/10)",
+      "start": 17.589785300006042,
+      "end": 17.607403000001796,
+      "split": "test",
+      "subset": "bug"
+    },
+    {
+      "name": "Running experiment (7/10)",
+      "start": 17.607461500010686,
+      "end": 17.622712800002773,
+      "split": "test",
+      "subset": "bug"
+    },
+    {
+      "name": "Running experiment (8/10)",
+      "start": 17.62275100000261,
+      "end": 17.63955629999691,
+      "split": "test",
+      "subset": "bug"
+    },
+    {
+      "name": "Running experiment (9/10)",
+      "start": 17.63962000000174,
+      "end": 17.65826620000007,
+      "split": "test",
+      "subset": "bug"
+    },
+    {
+      "name": "Scoring",
+      "start": 17.48428910000075,
+      "end": 17.658271400010563,
+      "split": "test",
+      "subset": "bug"
+    },
+    {
+      "name": "Encoding training samples",
+      "start": 17.701709400003892,
+      "end": 20.665415600000415,
+      "split": "test",
+      "subset": "jav"
+    },
+    {
+      "name": "Encoding test samples",
+      "start": 20.673202100006165,
+      "end": 25.136092000000644,
+      "split": "test",
+      "subset": "jav"
+    },
+    {
+      "name": "Running experiment (0/10)",
+      "start": 25.13620510000328,
+      "end": 25.153344899998046,
+      "split": "test",
+      "subset": "jav"
+    },
+    {
+      "name": "Running experiment (1/10)",
+      "start": 25.153396599998814,
+      "end": 25.17205360000662,
+      "split": "test",
+      "subset": "jav"
+    },
+    {
+      "name": "Running experiment (2/10)",
+      "start": 25.172129400001722,
+      "end": 25.190738999997848,
+      "split": "test",
+      "subset": "jav"
+    },
+    {
+      "name": "Running experiment (3/10)",
+      "start": 25.190800099997432,
+      "end": 25.20990729999903,
+      "split": "test",
+      "subset": "jav"
+    },
+    {
+      "name": "Running experiment (4/10)",
+      "start": 25.20999550000124,
+      "end": 25.227516600003582,
+      "split": "test",
+      "subset": "jav"
+    },
+    {
+      "name": "Running experiment (5/10)",
+      "start": 25.227653100009775,
+      "end": 25.246369800006505,
+      "split": "test",
+      "subset": "jav"
+    },
+    {
+      "name": "Running experiment (6/10)",
+      "start": 25.246458300011,
+      "end": 25.263704099997994,
+      "split": "test",
+      "subset": "jav"
+    },
+    {
+      "name": "Running experiment (7/10)",
+      "start": 25.263754700004938,
+      "end": 25.280334000010043,
+      "split": "test",
+      "subset": "jav"
+    },
+    {
+      "name": "Running experiment (8/10)",
+      "start": 25.280376700000488,
+      "end": 25.29257079999661,
+      "split": "test",
+      "subset": "jav"
+    },
+    {
+      "name": "Running experiment (9/10)",
+      "start": 25.292631000003894,
+      "end": 25.31081730000733,
+      "split": "test",
+      "subset": "jav"
+    },
+    {
+      "name": "Scoring",
+      "start": 25.136126199999126,
+      "end": 25.3108232000086,
+      "split": "test",
+      "subset": "jav"
+    },
+    {
+      "name": "Encoding training samples",
+      "start": 25.354331499998807,
+      "end": 27.55512990000716,
+      "split": "test",
+      "subset": "mad"
+    },
+    {
+      "name": "Encoding test samples",
+      "start": 27.561637400009204,
+      "end": 30.556352100000367,
+      "split": "test",
+      "subset": "mad"
+    },
+    {
+      "name": "Running experiment (0/10)",
+      "start": 30.556514199997764,
+      "end": 30.572733000008157,
+      "split": "test",
+      "subset": "mad"
+    },
+    {
+      "name": "Running experiment (1/10)",
+      "start": 30.572796100008418,
+      "end": 30.590464200009592,
+      "split": "test",
+      "subset": "mad"
+    },
+    {
+      "name": "Running experiment (2/10)",
+      "start": 30.590534100003424,
+      "end": 30.60697990001063,
+      "split": "test",
+      "subset": "mad"
+    },
+    {
+      "name": "Running experiment (3/10)",
+      "start": 30.607037499998114,
+      "end": 30.624480800004676,
+      "split": "test",
+      "subset": "mad"
+    },
+    {
+      "name": "Running experiment (4/10)",
+      "start": 30.624559900010354,
+      "end": 30.64242470001045,
+      "split": "test",
+      "subset": "mad"
+    },
+    {
+      "name": "Running experiment (5/10)",
+      "start": 30.642504400006146,
+      "end": 30.658332699997118,
+      "split": "test",
+      "subset": "mad"
+    },
+    {
+      "name": "Running experiment (6/10)",
+      "start": 30.658385100003215,
+      "end": 30.673290300008375,
+      "split": "test",
+      "subset": "mad"
+    },
+    {
+      "name": "Running experiment (7/10)",
+      "start": 30.67333750000398,
+      "end": 30.688411499999347,
+      "split": "test",
+      "subset": "mad"
+    },
+    {
+      "name": "Running experiment (8/10)",
+      "start": 30.688498200004688,
+      "end": 30.706874299998162,
+      "split": "test",
+      "subset": "mad"
+    },
+    {
+      "name": "Running experiment (9/10)",
+      "start": 30.70698220000486,
+      "end": 30.72464190000028,
+      "split": "test",
+      "subset": "mad"
+    },
+    {
+      "name": "Scoring",
+      "start": 30.556414100006805,
+      "end": 30.72465080000984,
+      "split": "test",
+      "subset": "mad"
+    },
+    {
+      "name": "Encoding training samples",
+      "start": 30.766969999996945,
+      "end": 33.43242630000168,
+      "split": "test",
+      "subset": "mak"
+    },
+    {
+      "name": "Encoding test samples",
+      "start": 33.43969250000373,
+      "end": 36.3754256000102,
+      "split": "test",
+      "subset": "mak"
+    },
+    {
+      "name": "Running experiment (0/10)",
+      "start": 36.37555389999761,
+      "end": 36.39065990000381,
+      "split": "test",
+      "subset": "mak"
+    },
+    {
+      "name": "Running experiment (1/10)",
+      "start": 36.39070630000788,
+      "end": 36.40445860000909,
+      "split": "test",
+      "subset": "mak"
+    },
+    {
+      "name": "Running experiment (2/10)",
+      "start": 36.40458960000251,
+      "end": 36.42051799999899,
+      "split": "test",
+      "subset": "mak"
+    },
+    {
+      "name": "Running experiment (3/10)",
+      "start": 36.420562600003905,
+      "end": 36.43388589999813,
+      "split": "test",
+      "subset": "mak"
+    },
+    {
+      "name": "Running experiment (4/10)",
+      "start": 36.43398810000508,
+      "end": 36.45273710000038,
+      "split": "test",
+      "subset": "mak"
+    },
+    {
+      "name": "Running experiment (5/10)",
+      "start": 36.452794800003176,
+      "end": 36.465698100000736,
+      "split": "test",
+      "subset": "mak"
+    },
+    {
+      "name": "Running experiment (6/10)",
+      "start": 36.46585239999695,
+      "end": 36.48262930000783,
+      "split": "test",
+      "subset": "mak"
+    },
+    {
+      "name": "Running experiment (7/10)",
+      "start": 36.48269150000124,
+      "end": 36.49889909999911,
+      "split": "test",
+      "subset": "mak"
+    },
+    {
+      "name": "Running experiment (8/10)",
+      "start": 36.4989554000058,
+      "end": 36.51473039999837,
+      "split": "test",
+      "subset": "mak"
+    },
+    {
+      "name": "Running experiment (9/10)",
+      "start": 36.51479270000709,
+      "end": 36.53183089999948,
+      "split": "test",
+      "subset": "mak"
+    },
+    {
+      "name": "Scoring",
+      "start": 36.375466600002255,
+      "end": 36.53184690000489,
+      "split": "test",
+      "subset": "mak"
+    },
+    {
+      "name": "Encoding training samples",
+      "start": 36.575311599997804,
+      "end": 39.412478199999896,
+      "split": "test",
+      "subset": "min"
+    },
+    {
+      "name": "Encoding test samples",
+      "start": 39.4195277000108,
+      "end": 44.21684730000561,
+      "split": "test",
+      "subset": "min"
+    },
+    {
+      "name": "Running experiment (0/10)",
+      "start": 44.21692659999826,
+      "end": 44.23233230000187,
+      "split": "test",
+      "subset": "min"
+    },
+    {
+      "name": "Running experiment (1/10)",
+      "start": 44.232497800010606,
+      "end": 44.248090900000534,
+      "split": "test",
+      "subset": "min"
+    },
+    {
+      "name": "Running experiment (2/10)",
+      "start": 44.24814190001052,
+      "end": 44.2643936000095,
+      "split": "test",
+      "subset": "min"
+    },
+    {
+      "name": "Running experiment (3/10)",
+      "start": 44.26447370000824,
+      "end": 44.2816129999992,
+      "split": "test",
+      "subset": "min"
+    },
+    {
+      "name": "Running experiment (4/10)",
+      "start": 44.28168000000005,
+      "end": 44.29697480000323,
+      "split": "test",
+      "subset": "min"
+    },
+    {
+      "name": "Running experiment (5/10)",
+      "start": 44.297053200003575,
+      "end": 44.315208100000746,
+      "split": "test",
+      "subset": "min"
+    },
+    {
+      "name": "Running experiment (6/10)",
+      "start": 44.315296700006,
+      "end": 44.33135449999827,
+      "split": "test",
+      "subset": "min"
+    },
+    {
+      "name": "Running experiment (7/10)",
+      "start": 44.33146359999955,
+      "end": 44.346639700001106,
+      "split": "test",
+      "subset": "min"
+    },
+    {
+      "name": "Running experiment (8/10)",
+      "start": 44.34670730000653,
+      "end": 44.357871300002444,
+      "split": "test",
+      "subset": "min"
+    },
+    {
+      "name": "Running experiment (9/10)",
+      "start": 44.35793320000812,
+      "end": 44.373728999999,
+      "split": "test",
+      "subset": "min"
+    },
+    {
+      "name": "Scoring",
+      "start": 44.21686500000942,
+      "end": 44.37373620001017,
+      "split": "test",
+      "subset": "min"
+    },
+    {
+      "name": "Encoding training samples",
+      "start": 44.41591700000572,
+      "end": 45.55152610001096,
+      "split": "test",
+      "subset": "mui"
+    },
+    {
+      "name": "Encoding test samples",
+      "start": 45.55613009999797,
+      "end": 48.141678700005286,
+      "split": "test",
+      "subset": "mui"
+    },
+    {
+      "name": "Running experiment (0/10)",
+      "start": 48.14173689999734,
+      "end": 48.157868399997824,
+      "split": "test",
+      "subset": "mui"
+    },
+    {
+      "name": "Running experiment (1/10)",
+      "start": 48.157924099999946,
+      "end": 48.17633850000857,
+      "split": "test",
+      "subset": "mui"
+    },
+    {
+      "name": "Running experiment (2/10)",
+      "start": 48.176386300008744,
+      "end": 48.1906289000035,
+      "split": "test",
+      "subset": "mui"
+    },
+    {
+      "name": "Running experiment (3/10)",
+      "start": 48.190673500008415,
+      "end": 48.20527890000085,
+      "split": "test",
+      "subset": "mui"
+    },
+    {
+      "name": "Running experiment (4/10)",
+      "start": 48.20532580000872,
+      "end": 48.21923090000928,
+      "split": "test",
+      "subset": "mui"
+    },
+    {
+      "name": "Running experiment (5/10)",
+      "start": 48.21926600000006,
+      "end": 48.234501300001284,
+      "split": "test",
+      "subset": "mui"
+    },
+    {
+      "name": "Running experiment (6/10)",
+      "start": 48.234548899999936,
+      "end": 48.25252360000741,
+      "split": "test",
+      "subset": "mui"
+    },
+    {
+      "name": "Running experiment (7/10)",
+      "start": 48.25256920000538,
+      "end": 48.26762490000692,
+      "split": "test",
+      "subset": "mui"
+    },
+    {
+      "name": "Running experiment (8/10)",
+      "start": 48.26767830000608,
+      "end": 48.28458700000192,
+      "split": "test",
+      "subset": "mui"
+    },
+    {
+      "name": "Running experiment (9/10)",
+      "start": 48.28469490000862,
+      "end": 48.299759400004405,
+      "split": "test",
+      "subset": "mui"
+    },
+    {
+      "name": "Scoring",
+      "start": 48.14169910000055,
+      "end": 48.2997655000072,
+      "split": "test",
+      "subset": "mui"
+    },
+    {
+      "name": "Encoding training samples",
+      "start": 48.33855780000158,
+      "end": 48.95746030000737,
+      "split": "test",
+      "subset": "rej"
+    },
+    {
+      "name": "Encoding test samples",
+      "start": 48.96330860001035,
+      "end": 50.553900600003544,
+      "split": "test",
+      "subset": "rej"
+    },
+    {
+      "name": "Running experiment (0/10)",
+      "start": 50.55396600000677,
+      "end": 50.56858630001079,
+      "split": "test",
+      "subset": "rej"
+    },
+    {
+      "name": "Running experiment (1/10)",
+      "start": 50.56863900000462,
+      "end": 50.58385609999823,
+      "split": "test",
+      "subset": "rej"
+    },
+    {
+      "name": "Running experiment (2/10)",
+      "start": 50.58391020000272,
+      "end": 50.59770150000986,
+      "split": "test",
+      "subset": "rej"
+    },
+    {
+      "name": "Running experiment (3/10)",
+      "start": 50.59781289999955,
+      "end": 50.610585000002175,
+      "split": "test",
+      "subset": "rej"
+    },
+    {
+      "name": "Running experiment (4/10)",
+      "start": 50.6106226999982,
+      "end": 50.6249444999994,
+      "split": "test",
+      "subset": "rej"
+    },
+    {
+      "name": "Running experiment (5/10)",
+      "start": 50.6249925000011,
+      "end": 50.640248900002916,
+      "split": "test",
+      "subset": "rej"
+    },
+    {
+      "name": "Running experiment (6/10)",
+      "start": 50.64028020000842,
+      "end": 50.652713800009224,
+      "split": "test",
+      "subset": "rej"
+    },
+    {
+      "name": "Running experiment (7/10)",
+      "start": 50.65275000000838,
+      "end": 50.66576580000401,
+      "split": "test",
+      "subset": "rej"
+    },
+    {
+      "name": "Running experiment (8/10)",
+      "start": 50.66584080000757,
+      "end": 50.68298680000589,
+      "split": "test",
+      "subset": "rej"
+    },
+    {
+      "name": "Running experiment (9/10)",
+      "start": 50.68304750000243,
+      "end": 50.696808599997894,
+      "split": "test",
+      "subset": "rej"
+    },
+    {
+      "name": "Scoring",
+      "start": 50.55392940000456,
+      "end": 50.69681290000153,
+      "split": "test",
+      "subset": "rej"
+    },
+    {
+      "name": "Encoding training samples",
+      "start": 50.744645099999616,
+      "end": 53.95414640000672,
+      "split": "test",
+      "subset": "sun"
+    },
+    {
+      "name": "Encoding test samples",
+      "start": 53.96377550000034,
+      "end": 59.47015520000423,
+      "split": "test",
+      "subset": "sun"
+    },
+    {
+      "name": "Running experiment (0/10)",
+      "start": 59.470243100004154,
+      "end": 59.49209610000253,
+      "split": "test",
+      "subset": "sun"
+    },
+    {
+      "name": "Running experiment (1/10)",
+      "start": 59.49216229999729,
+      "end": 59.512130400005844,
+      "split": "test",
+      "subset": "sun"
+    },
+    {
+      "name": "Running experiment (2/10)",
+      "start": 59.512240199997905,
+      "end": 59.53013590000046,
+      "split": "test",
+      "subset": "sun"
+    },
+    {
+      "name": "Running experiment (3/10)",
+      "start": 59.53019380000478,
+      "end": 59.54848620000121,
+      "split": "test",
+      "subset": "sun"
+    },
+    {
+      "name": "Running experiment (4/10)",
+      "start": 59.5485553000035,
+      "end": 59.56781439999759,
+      "split": "test",
+      "subset": "sun"
+    },
+    {
+      "name": "Running experiment (5/10)",
+      "start": 59.56787480000639,
+      "end": 59.58585499999754,
+      "split": "test",
+      "subset": "sun"
+    },
+    {
+      "name": "Running experiment (6/10)",
+      "start": 59.58593810000457,
+      "end": 59.604316600001766,
+      "split": "test",
+      "subset": "sun"
+    },
+    {
+      "name": "Running experiment (7/10)",
+      "start": 59.604389800006174,
+      "end": 59.62450700000045,
+      "split": "test",
+      "subset": "sun"
+    },
+    {
+      "name": "Running experiment (8/10)",
+      "start": 59.62459050001053,
+      "end": 59.6456135000044,
+      "split": "test",
+      "subset": "sun"
+    },
+    {
+      "name": "Running experiment (9/10)",
+      "start": 59.64576379999926,
+      "end": 59.677179500009515,
+      "split": "test",
+      "subset": "sun"
+    },
+    {
+      "name": "Scoring",
+      "start": 59.47018210000533,
+      "end": 59.67719780000334,
+      "split": "test",
+      "subset": "sun"
+    }
+  ]
+}
