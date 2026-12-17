@@ -1,0 +1,179 @@
+{
+  "dataset_revision": "685471a409449f8f8c6337dabac334ecb762d4f0",
+  "task_name": "EmotionAnalysisPlus.v2",
+  "mteb_version": "2.28.6",
+  "scores": {
+    "test": [
+      {
+        "scores_per_experiment": [
+          {
+            "accuracy": 0.33025,
+            "lrap": 0.604643,
+            "f1": 0.338596,
+            "hamming": 0.360627
+          },
+          {
+            "accuracy": 0.337867,
+            "lrap": 0.644813,
+            "f1": 0.31825,
+            "hamming": 0.374683
+          },
+          {
+            "accuracy": 0.347116,
+            "lrap": 0.647171,
+            "f1": 0.319676,
+            "hamming": 0.385564
+          },
+          {
+            "accuracy": 0.31284,
+            "lrap": 0.652249,
+            "f1": 0.3345,
+            "hamming": 0.351378
+          },
+          {
+            "accuracy": 0.304135,
+            "lrap": 0.640823,
+            "f1": 0.349915,
+            "hamming": 0.340406
+          },
+          {
+            "accuracy": 0.326986,
+            "lrap": 0.629625,
+            "f1": 0.347697,
+            "hamming": 0.358905
+          },
+          {
+            "accuracy": 0.241567,
+            "lrap": 0.562568,
+            "f1": 0.330126,
+            "hamming": 0.270493
+          },
+          {
+            "accuracy": 0.290533,
+            "lrap": 0.626224,
+            "f1": 0.327817,
+            "hamming": 0.324084
+          },
+          {
+            "accuracy": 0.286725,
+            "lrap": 0.623867,
+            "f1": 0.325742,
+            "hamming": 0.318643
+          },
+          {
+            "accuracy": 0.288901,
+            "lrap": 0.62695,
+            "f1": 0.310478,
+            "hamming": 0.324084
+          }
+        ],
+        "accuracy": 0.306692,
+        "lrap": 0.625893,
+        "f1": 0.33028,
+        "hamming": 0.340887,
+        "main_score": 0.306692,
+        "hf_subset": "tir",
+        "languages": [
+          "tir-Ethi"
+        ],
+        "mteb_version": "2.28.6"
+      }
+    ]
+  },
+  "evaluation_time": 1.226424299995415,
+  "kg_co2_emissions": null,
+  "date": 1797543122.373336,
+  "evaluation_phases": [
+    {
+      "name": "Encoding training samples",
+      "start": 2.800006768666208e-06,
+      "end": 0.026151099998969585,
+      "split": "test",
+      "subset": "tir"
+    },
+    {
+      "name": "Encoding test samples",
+      "start": 0.03078329999698326,
+      "end": 0.20836410000629257,
+      "split": "test",
+      "subset": "tir"
+    },
+    {
+      "name": "Running experiment (0/10)",
+      "start": 0.21138190000783652,
+      "end": 0.30976689999806695,
+      "split": "test",
+      "subset": "tir"
+    },
+    {
+      "name": "Running experiment (1/10)",
+      "start": 0.3097787000006065,
+      "end": 0.4085122999968007,
+      "split": "test",
+      "subset": "tir"
+    },
+    {
+      "name": "Running experiment (2/10)",
+      "start": 0.40852490000543185,
+      "end": 0.5070010000054026,
+      "split": "test",
+      "subset": "tir"
+    },
+    {
+      "name": "Running experiment (3/10)",
+      "start": 0.5070129000087036,
+      "end": 0.6070035000011558,
+      "split": "test",
+      "subset": "tir"
+    },
+    {
+      "name": "Running experiment (4/10)",
+      "start": 0.607015000001411,
+      "end": 0.7123649999994086,
+      "split": "test",
+      "subset": "tir"
+    },
+    {
+      "name": "Running experiment (5/10)",
+      "start": 0.712376099996618,
+      "end": 0.8097963000036543,
+      "split": "test",
+      "subset": "tir"
+    },
+    {
+      "name": "Running experiment (6/10)",
+      "start": 0.8098073000001023,
+      "end": 0.9080527000041911,
+      "split": "test",
+      "subset": "tir"
+    },
+    {
+      "name": "Running experiment (7/10)",
+      "start": 0.9080654999997932,
+      "end": 1.007456599996658,
+      "split": "test",
+      "subset": "tir"
+    },
+    {
+      "name": "Running experiment (8/10)",
+      "start": 1.0074682999984361,
+      "end": 1.1062671999970917,
+      "split": "test",
+      "subset": "tir"
+    },
+    {
+      "name": "Running experiment (9/10)",
+      "start": 1.1062788999988697,
+      "end": 1.2078405000065686,
+      "split": "test",
+      "subset": "tir"
+    },
+    {
+      "name": "Scoring",
+      "start": 0.2113792000018293,
+      "end": 1.2078446000086842,
+      "split": "test",
+      "subset": "tir"
+    }
+  ]
+}
