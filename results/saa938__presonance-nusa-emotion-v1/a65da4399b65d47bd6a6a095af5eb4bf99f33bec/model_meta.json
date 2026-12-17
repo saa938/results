@@ -1,0 +1,55 @@
+{
+    "loader_kwargs": {
+        "trust_remote_code": true
+    },
+    "name": "saa938/presonance-nusa-emotion-v1",
+    "revision": "a65da4399b65d47bd6a6a095af5eb4bf99f33bec",
+    "release_date": "2026-12-17",
+    "languages": [
+        "bbc-Latn",
+        "bew-Latn",
+        "bug-Latn",
+        "jav-Latn",
+        "mad-Latn",
+        "mak-Latn",
+        "min-Latn",
+        "mui-Latn",
+        "rej-Latn",
+        "sun-Latn"
+    ],
+    "n_parameters": 12322549,
+    "n_active_parameters_override": null,
+    "n_embedding_parameters": 0,
+    "memory_usage_mb": 95.0,
+    "max_tokens": null,
+    "embed_dim": 7,
+    "license": "apache-2.0",
+    "open_weights": true,
+    "public_training_code": null,
+    "public_training_data": "https://huggingface.co/datasets/mteb/NusaParagraphEmotionClassification",
+    "framework": [
+        "Sentence Transformers",
+        "PyTorch"
+    ],
+    "reference": "https://huggingface.co/saa938/presonance-nusa-emotion-v1",
+    "similarity_fn_name": "dot",
+    "use_instructions": false,
+    "training_datasets": [
+        "NusaParagraphEmotionClassification"
+    ],
+    "adapted_from": null,
+    "superseded_by": null,
+    "modalities": [
+        "text"
+    ],
+    "model_type": [
+        "dense"
+    ],
+    "citation": null,
+    "contacts": null,
+    "experiment_kwargs": null,
+    "output_dtypes": "float32",
+    "extra_requirements_groups": null,
+    "loader": "NusaLanguageEncoder",
+    "is_cross_encoder": false
+}
