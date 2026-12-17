@@ -135,98 +135,98 @@
       }
     ]
   },
-  "evaluation_time": 2.011195500002941,
+  "evaluation_time": 3.6254705999999715,
   "kg_co2_emissions": null,
-  "date": 1797431535.810027,
+  "date": 1797459930.608246,
   "evaluation_phases": [
     {
       "name": "Encoding training samples",
-      "start": 1.379998866468668e-05,
-      "end": 1.0438806999882217,
+      "start": 1.3800000033370452e-05,
+      "end": 1.7513698000000204,
       "split": "test",
       "subset": "default"
     },
     {
       "name": "Encoding test samples",
-      "start": 1.0485390000103507,
-      "end": 1.9048979000071995,
+      "start": 1.7583113000000594,
+      "end": 3.4395501000000195,
       "split": "test",
       "subset": "default"
     },
     {
       "name": "Running experiment (0/10)",
-      "start": 1.9049796999897808,
-      "end": 1.917170900007477,
+      "start": 3.4397033000000192,
+      "end": 3.456618300000059,
       "split": "test",
       "subset": "default"
     },
     {
       "name": "Running experiment (1/10)",
-      "start": 1.917236800014507,
-      "end": 1.924706799996784,
+      "start": 3.4567519000000857,
+      "end": 3.470276300000023,
       "split": "test",
       "subset": "default"
     },
     {
       "name": "Running experiment (2/10)",
-      "start": 1.9247668999887537,
-      "end": 1.9321715999976732,
+      "start": 3.470395000000053,
+      "end": 3.484094700000014,
       "split": "test",
       "subset": "default"
     },
     {
       "name": "Running experiment (3/10)",
-      "start": 1.9322310000134166,
-      "end": 1.9396844000148121,
+      "start": 3.4841981000000715,
+      "end": 3.4978494000000637,
       "split": "test",
       "subset": "default"
     },
     {
       "name": "Running experiment (4/10)",
-      "start": 1.9397386999917217,
-      "end": 1.9471135000057984,
+      "start": 3.4979788000000553,
+      "end": 3.5103692000000137,
       "split": "test",
       "subset": "default"
     },
     {
       "name": "Running experiment (5/10)",
-      "start": 1.9471642000135034,
-      "end": 1.954750500008231,
+      "start": 3.5104765000000953,
+      "end": 3.522035100000039,
       "split": "test",
       "subset": "default"
     },
     {
       "name": "Running experiment (6/10)",
-      "start": 1.9548056999919936,
-      "end": 1.9622481999977026,
+      "start": 3.522116600000004,
+      "end": 3.538705499999992,
       "split": "test",
       "subset": "default"
     },
     {
       "name": "Running experiment (7/10)",
-      "start": 1.962302300002193,
-      "end": 1.9697495000145864,
+      "start": 3.538815999999997,
+      "end": 3.552663700000039,
       "split": "test",
       "subset": "default"
     },
     {
       "name": "Running experiment (8/10)",
-      "start": 1.9698042999953032,
-      "end": 1.9773410999914631,
+      "start": 3.55279900000005,
+      "end": 3.565742900000032,
       "split": "test",
       "subset": "default"
     },
     {
       "name": "Running experiment (9/10)",
-      "start": 1.9773907999915536,
-      "end": 1.9844691999896895,
+      "start": 3.5658895999999913,
+      "end": 3.5780531000000337,
       "split": "test",
       "subset": "default"
     },
     {
       "name": "Scoring",
-      "start": 1.904910999990534,
-      "end": 1.9844710000033956,
+      "start": 3.4395792999999912,
+      "end": 3.57805970000004,
       "split": "test",
       "subset": "default"
     }
